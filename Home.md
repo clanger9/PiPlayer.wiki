@@ -31,6 +31,8 @@ Your wireless network ID and password
 ## Get connected 
 Menu -> Preferences -> WiFi Configuration. Should show 'wlan0' in Adapter. If not there, wireless isn't working. I had to put another dongle in from my set top box, which worked fine. Click 'Scan', double-click on your wireless network ID and put your wireless password in the 'PSK' box. 
 Start Epiphany browser (globe icon), enter www.google.com and check you are online. 
+![Now we're online](http://www.factbucket.com/IMG_1109.jpg)
+
 ## Update Linux 
 Next update the operating system to the latest version. Start LXTerminal (black screen icon), type in 'sudo apt-get update && sudo apt-get upgrade'. Let it complete the upgrade (can take a while - at least 30 minutes). You should reboot your Pi after the upgrade is finished. 
 ## Configure Linux 
