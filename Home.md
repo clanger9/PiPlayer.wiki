@@ -34,13 +34,19 @@ Start Epiphany browser (globe icon), enter www.google.com and check you are onli
 ![Now we're online](http://www.factbucket.com/IMG_1109.jpg)
 
 ## Update Linux 
-Next update the operating system to the latest version. Start LXTerminal (black screen icon), type in 'sudo apt-get update && sudo apt-get upgrade'. Let it complete the upgrade (can take a while - at least 30 minutes). You should reboot your Pi after the upgrade is finished. 
+Next update the operating system to the latest version. Start LXTerminal (black screen icon), type in
+    sudo apt-get update && sudo apt-get upgrade
+
+Let it complete the upgrade (this will take a while - at least 30 minutes).
+
 ## Configure Linux 
 Enter the following command
     sudo raspi-config
+
 From the menu system
     sudo swapoff -a
     sudo dd if=/dev/zero of=/var/swap bs=1M count=100
+
 Enable USB sound as default 
     sudo nano /etc/modprobe.d/alsa-base.conf
     # options snd-usb-audio index=-2
@@ -53,6 +59,7 @@ Enable USB sound as default
 ## Install mpd 
     sudo apt-get install mpd
     sudo nano /etc/mpd.conf
+
 Add group "audio" 
 Comment out sample rate etc
     audio_buffer_size "2048"
@@ -80,14 +87,14 @@ Install avahi daemon:
  
     sudo nano /etc/avahi/services/http.service 
 with content: 
-    <service-group>
-        <name replace-wildcards="yes">%h</name>
-        <service>
-            <type>_http._tcp</type>
-            <port>80</port>
-            <txt-record>path=/home/pi/mediaplayer/web</txt-record>
-        </service>
-    </service-group> 
+    <service-group>  
+        <name replace-wildcards="yes">%h</name>  
+        <service>  
+            <type>_http._tcp</type>  
+            <port>80</port>  
+            <txt-record>path=/home/pi/mediaplayer/web</txt-record>  
+        </service>  
+    </service-group>   
  
     sudo reboot
  
