@@ -1,6 +1,4 @@
-This is a quick guide to making an OpenHome/AirPlay receiver using a Raspberry Pi. To follow this guide, you don't need to know how to use Linux. You do need to be able to use a mouse and type things in correctly :-)
-
-Just follow everything here carefully and it should work...
+This is a quick guide to making an OpenHome/AirPlay receiver using a Raspberry Pi. To follow this guide, you don't need to know how to use Linux. You do need to be able to use a mouse and type things in correctly. Don't worry, it'll be fine :-)
 
 ## Acknowledgements
 This page was put together using information from PeteManchester's excellent [MediaPlayer site](https://github.com/PeteManchester/MediaPlayer/wiki/Install-Raspberry-Pi) and guussie's very helpful [MediaPlayer configuration guide](https://github.com/guussie/PiDS/wiki/01.-Digital-Streamer-based-on-a-Raspberry-Pi-and-the-openHome-mediaplayer). If you find this guide useful, please give them the credit.
@@ -18,20 +16,20 @@ You should also have the following on hand to make the initial setup easier:
 You can find all the above on eBay, or just buy the whole lot in a [kit from Maplin](http://www.maplin.co.uk/p/model-b-raspberry-pi-advanced-kit-with-wireless-keyboard-n34qg).
 ![Maplin kit](http://www.factbucket.com/IMG_1107.jpg)
  
-If you want the cheapest possible solution, just plug a set of computer speakers into the headphone socket on the Raspberry Pi. For something that sounds a little better, you'll need a suitable DAC, amplifier and speakers. I went for [these](http://audioengineusa.com/Store/Powered-Speaker-Systems/A2-plus-W-Powered-Desktop-Speakers) integrated speakers. They sound brilliant in a small room or study. For hi-fi use, a [Class T amplifier](https://en.wikipedia.org/wiki/Class-T_amplifier) like [this](http://www.tpdz.net/en/products/vx1/index.htm) is ideal, as it combines the DAC and amplifier functions into one unit.
+If you want the cheapest possible solution, just plug a set of computer speakers into the headphone socket on the Raspberry Pi. For something that sounds a little better, you'll need a suitable DAC, amplifier and speakers. I went for [these](http://audioengineusa.com/Store/Powered-Speaker-Systems/A2-plus-W-Powered-Desktop-Speakers) integrated speakers. They sound brilliant in a small room or study. For something a bit more hi-fi, a [Class T amplifier](https://en.wikipedia.org/wiki/Class-T_amplifier) like [this](http://www.tpdz.net/en/products/vx1/index.htm) is ideal, as it combines the DAC and amplifier functions into one unit. Many (but not all) USB DACs will work with Linux. It's probably a good idea to check [this list](http://www.ap-linux.com/documentation/supported-dacs/) before buying anything expensive.
 
 ## Stuff you need to know 
 You'll need to know your WiFi network ID and your WiFi password.
 
 ## Hardware setup 
 1. Unpack the Raspberry Pi kit
-2. If you bought a complete starter kit, just pop the pre-formatted SD card in. If not, install Raspian Debian Wheezy onto the card first by following [these instructions](https://www.raspberrypi.org/downloads). 
-3. Plug in the USB WiFi dongle, HDMI cable to the TV, micro USB cable to the power supply and USB keyboard & mouse. There's no need to plug in your DAC and speakers just yet. In the Maplin kit, the wireless USB keyboard dongle is hidden in the keyboard under a small hatch. The Maplin keyboard is rechargeable, so if you're not sure whether or not it is fully charged, you should connect it to the spare outlet on the power supply now. 
+2. If you bought a complete starter kit, just pop the SD card in. If not, download and install Raspian Debian Wheezy onto the card first by following [these instructions](https://www.raspberrypi.org/downloads). 
+3. Plug in the USB WiFi dongle, HDMI cable to the TV, micro USB cable to the power supply and USB keyboard & mouse. In the Maplin kit, the wireless USB keyboard dongle is hidden in the keyboard under a small hatch. The Maplin keyboard is rechargeable, so if you're not sure whether or not it is fully charged, you should connect it to the spare outlet on the power supply now. Don't plug in your DAC and speakers just yet.
 ![Initial connections to Raspberry Pi](http://www.factbucket.com/IMG_1106.jpg)
 4. Switch the power on and you should see it boot up.
 ![Initial boot](http://www.factbucket.com/IMG_1108.jpg)
 5. When the graphical desktop appears, switch the keyboard on (blue light) & check it works. If not, press the 'connect' button on the back. If there is no light, make sure it's connected to the power supply.
-6. If the desktop doesn't start automatically, start it now by typing the the command at the command prompt:
+6. If the desktop doesn't start automatically, start it now by typing the following command at the command prompt, followed by Enter:
 
     `startx`
  
@@ -41,8 +39,12 @@ Menu -> Preferences -> WiFi Configuration. Should show 'wlan0' in Adapter. Click
 Start Epiphany browser (globe icon), enter [www.google.com](http://www.google.com) and check you are online. 
 ![Now we're online](http://www.factbucket.com/IMG_1109.jpg)
 
+Now that you're online, it would be a good idea to go to this very page in the web browser. Enter [https://github.com/clanger9/PiPlayer/wiki/MediaPlayer-express-setup-guide](https://github.com/clanger9/PiPlayer/wiki/MediaPlayer-express-setup-guide). Now you can copy (Ctrl + c) and paste (Ctrl + v) the various commands instead of typing them. Much easier!
+
 ### Update Debian 
-Next update the operating system to the latest version. Start LXTerminal (black screen icon), type in
+First, update the operating system to the latest version. Start LXTerminal (black screen icon). This opens up a command terminal. All of the rest of this guide will involve typing (or copying and pasting) commands into this terminal. You'll be a natural at it by the end of this guide, trust me.
+
+Type in the following command, followed by Enter:
 
     sudo apt-get update && sudo apt-get upgrade
 
@@ -53,25 +55,36 @@ Enter the following command:
 
     sudo raspi-config
 
-Set the time zone to the correct one using the menu system.
+This will start the configuration program. Set the time zone to the correct one using the menu system. Exit the configuration program.
 
-We do not need a swapfile, so disable it with with: 
+We do not need a swapfile, so enter the following commands to disable. Press Enter after each line: 
 
     sudo swapoff -a
     sudo dd if=/dev/zero of=/var/swap bs=1M count=100
 
-Edit the audio configuration with:
+Now call up an editor to change the audio configuration:
 
     sudo nano /etc/modprobe.d/alsa-base.conf
 
-and edit the file to include the following lines:
+In the editor, you can move the cursor with the arrow keys, type and delete text etc in same way as any other text editing program. Look for the following line:
 
-    # options snd-usb-audio index=-2
+   options snd-usb-audio index=-2
+
+and change it to:
+ 
+   # options snd-usb-audio index=-2
+
+If you are on a UK or European Apple Mac, you may be wondering "Where the heck is the # key??". Hint: [hold down  Option and press 3](http://machash.com/mac-hash-key/). There it is. No, I don't know why it's not printed on the key. Ask Apple.
+
+Now add the following line at the end of the file:
+
     options snd-usb-audio nrpacks=1
 
-These lines ensure that the USB DAC or speakers will be used (if present) and tweaks the USB interface for best performance.
+These changes ensure that the USB DAC or speakers will be used (if present) and also tweak the USB interface for best performance.
 
-Finally, ensure the Pi always runs in 'performance' mode to reduce the chance of audio skipping
+Exit the editor by pressing "Ctrl + x" then "y".
+
+Finally, ensure the Pi always runs in 'performance' mode to reduce the chance of audio skipping. Enter the following commands in the terminal:
 
     sudo su
     echo -n performance > /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor
@@ -85,11 +98,11 @@ Install mpd with:
 
     sudo apt-get install mpd
 
-Configure mpd with:
+Edit mpd's configuration file with:
 
     sudo nano /etc/mpd.conf
 
-Edit the mpd.conf file so it contains the following lines:
+Edit the file so it contains the following lines:
 
     group "audio"              # uncommented to give mpd permission to access USB sound devices
 
@@ -122,11 +135,11 @@ Install MediaPlayer with:
     sudo install -m 755 -T mediaplayer.sh /usr/local/bin/mediaplayer
     sudo insserv mediaplayer
 
-Configure MediaPlayer with:
+Edit MediaPlayer's configuration file with:
 
     nano ~/mediaplayer/app.properties
 
-Edit the app.properties file so it contains the following lines:
+Edit the file so it contains the following lines:
 
     mediaplayer_friendly_name="MediaPlayer" 
     web_server_port=80
@@ -141,11 +154,11 @@ Install Bonjour with:
 
     sudo apt-get install libnss-mdns
 
-Configure Bonjour with: 
+Edit Bonjour's configuration file with: 
 
     sudo nano /etc/avahi/services/http.service
 
-Edit the http.service file so it contains the following lines:
+Edit the file so it contains the following lines:
 
     <service-group>
        <name replace-wildcards="yes">%h</name>
