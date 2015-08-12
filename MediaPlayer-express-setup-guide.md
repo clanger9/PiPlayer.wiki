@@ -129,8 +129,8 @@ Download MediaPlayer with:
     wget -O mediaplayer.zip https://goo.gl/SQRjrk 
     unzip mediaplayer.zip
 
-Note that I have used a shortened URL to make it easier to type. The full URL for the software is `https://github.com/PeteManchester/MediaPlayer/blob/master/com.upnp.mediaplayer/download/beta/mediaplayer.zip?raw=true'. 
-You now have a copy of the MediaPlayer software in `/home/pi/mediaplayer`  
+Note that I have used a shortened URL to make it easier to type. The full URL for the software is [https://github.com/PeteManchester/MediaPlayer/blob/master/com.upnp.mediaplayer/download/beta/mediaplayer.zip?raw=true](https://github.com/PeteManchester/MediaPlayer/blob/master/com.upnp.mediaplayer/download/beta/mediaplayer.zip?raw=true) - you could always download it with a web browser, if you prefer. 
+Either way, you now have a copy of the MediaPlayer software in `/home/pi/mediaplayer`  
 
 Install MediaPlayer with: 
 
