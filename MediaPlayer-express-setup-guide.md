@@ -191,7 +191,7 @@ When it asks for a password, enter `raspberry`.
 
 You can do something similar from a Windows machine with some [extra software](http://www.chiark.greenend.org.uk/~sgtatham/putty/).
 
-If you are connecting with a European Apple Mac, you may be wondering "Where the heck is the # key??". Hint: [hold down  Option and press 3](http://machash.com/mac-hash-key/). There it is. No, I don't know why it's not printed on the key. Ask Apple.
+If you are connecting with a European Apple Mac, you may be wondering "Where the heck is the # key??". Hint: [hold down  Option and press 3](http://machash.com/mac-hash-key/). There it is. No, I don't know why it's not printed on the keyboard. Ask Apple.
 
 
 
