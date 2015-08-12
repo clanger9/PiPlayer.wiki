@@ -31,7 +31,7 @@ Your wireless network ID and password
 5. When the graphical desktop appears, switch the keyboard on (blue light) & check it works. If not, press the 'connect' button on the back. If there is no light, make sure it's connected to the power supply.
 6. If the desktop doesn't start automatically, start it now by typing the command
 
-    startx
+    `startx`
  
 # Setting up the Debian operating system 
 ## Get connected 
