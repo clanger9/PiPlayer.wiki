@@ -110,6 +110,8 @@ Edit mpd's configuration file with:
 
 This is a long file and you'll need to scroll around to find all the following configuration options. Edit the file so it contains all of the the following:
 
+    #state_file                "/var/lib/mpd/state"
+
     group "audio"              # uncommented to give mpd permission to access USB sound devices
 
     audio_output {
