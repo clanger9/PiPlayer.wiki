@@ -132,8 +132,8 @@ Edit the app.properties file so it contains the following lines:
 
 Save the changes with Ctrl+x, y
 
-### Add to Bonjour 
-Bonjour enables other computers on your network to find your Pi. The following steps allow you to easily access MediaPlayer's web page from your browser.
+### Install the Bonjour service
+Bonjour enables other computers on your network to easily find your Pi. The following steps allow you to access MediaPlayer's web page from your browser via [http://raspberrypi.local](http://raspberrypi.local) .
 
 Install Bonjour with: 
 
