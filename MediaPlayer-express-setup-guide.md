@@ -35,7 +35,9 @@ You'll need to know your WiFi network ID and your WiFi password.
  
 ## Setting up the Debian operating system
 ### Find your way around the desktop
-There's menu bar at the top of the screen from which you can start commonly-used programs. We'll be using Epiphany Web Browser ![Epiphany Web Browser](http://www.factbucket.com/epiphany.png) and LXTerminal ![LXTerminal](http://www.factbucket.com/terminal.png).
+There's menu bar at the top of the screen from which you can start commonly-used programs. 
+We'll be using Epiphany Web Browser ![Epiphany Web Browser](http://www.factbucket.com/epiphany.png) and LXTerminal ![LXTerminal](http://www.factbucket.com/terminal.png).
+
 First though, we need to set up WiFi. 
 
 ### Get connected 
