@@ -134,16 +134,16 @@ MediaPlayer provides the AirPlay and OpenHome services that are recognised by Li
 
 Download the beta version of MediaPlayer with:
 
-    wget -O mediaplayer.zip https://goo.gl/SQRjrk 
-    unzip mediaplayer.zip
+    wget -O ~/mediaplayer.zip https://goo.gl/SQRjrk 
+    unzip ~/mediaplayer.zip
 
 Note that I have used a shortened URL to make it easier to type. The full URL for the beta version of the software is [https://github.com/PeteManchester/MediaPlayer/blob/master/com.upnp.mediaplayer/download/beta/mediaplayer.zip?raw=true](https://github.com/PeteManchester/MediaPlayer/blob/master/com.upnp.mediaplayer/download/beta/mediaplayer.zip?raw=true). Pete has fixed some issues in the scripts at the time of writing, so I recommend you get the beta version. You could always download it with a web browser, if you prefer. 
 Either way, you now have a copy of the MediaPlayer software in `/home/pi/mediaplayer`  
 
-Install MediaPlayer with: 
+Install the MediaPlayer startup scripts with: 
 
-    sudo install -m 755 -T mediaplayer/scripts/mediaplayer.init /etc/init.d/mediaplayer
-    sudo install -m 755 -T mediaplayer/scripts/mediaplayer.sh /usr/local/bin/mediaplayer
+    sudo install -m 755 -T ~/mediaplayer/scripts/mediaplayer.init /etc/init.d/mediaplayer
+    sudo install -m 755 -T ~/mediaplayer/scripts/mediaplayer.sh /usr/local/bin/mediaplayer
     sudo insserv mediaplayer
 
 Edit MediaPlayer's configuration file with:
