@@ -154,11 +154,7 @@ Configure remotely from another computer
     ssh pi@raspberrypi.local
 
 The password is `raspberry` 
- 
-## Issues
 
-1. There are two 'pops' from the speaker on boot-up as the sound system is initialised.
-2. CPU usage with AirPlay is high and occasionally causes the audio to break up.
 
 
 
