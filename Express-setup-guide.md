@@ -154,7 +154,7 @@ Configure remotely from another computer
 
 The password is `raspberry` 
  
- ## Issues
+## Issues
 
 1. There are two loud 'pops' from the speaker on boot-up as the sound system is initialised.
 2. Heavy CPU usage e.g. accessing the web page while playing music causes the audio to break up.
