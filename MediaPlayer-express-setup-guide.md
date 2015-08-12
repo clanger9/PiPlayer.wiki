@@ -1,4 +1,6 @@
-This is a quick guide to making an OpenHome/AirPlay receiver using a Raspberry Pi. To follow this guide, you don't need to know how to use Linux. Just follow everything here carefully and it should work.
+This is a quick guide to making an OpenHome/AirPlay receiver using a Raspberry Pi. To follow this guide, you don't need to know how to use Linux. You do need to be able to use a mouse and type things in correctly :-)
+
+Just follow everything here carefully and it should work...
 
 ## Acknowledgements
 This page was put together using information from PeteManchester's excellent [MediaPlayer site](https://github.com/PeteManchester/MediaPlayer/wiki/Install-Raspberry-Pi) and guussie's very helpful [MediaPlayer configuration guide](https://github.com/guussie/PiDS/wiki/01.-Digital-Streamer-based-on-a-Raspberry-Pi-and-the-openHome-mediaplayer). If you find this guide useful, please give them the credit.
