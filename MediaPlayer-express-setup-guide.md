@@ -68,13 +68,11 @@ Now call up an editor to change the audio configuration:
 
 In the editor, you can move the cursor with the arrow keys, type and delete text etc in same way as any other text editing program. Look for the following line:
 
-   options snd-usb-audio index=-2
+    options snd-usb-audio index=-2
 
 and change it to:
  
-   # options snd-usb-audio index=-2
-
-If you are on a UK or European Apple Mac, you may be wondering "Where the heck is the # key??". Hint: [hold down  Option and press 3](http://machash.com/mac-hash-key/). There it is. No, I don't know why it's not printed on the key. Ask Apple.
+    # options snd-usb-audio index=-2
 
 Now add the following line at the end of the file:
 
@@ -181,15 +179,20 @@ That's it!
 * You can stream to the device over Songcast (using Kinsky or Kazoo) or AirPlay (from iThings) 
 * You can access the web configuration screen via [http://raspberrypi.local](http://raspberrypi.local) 
  
-## Options 
- 
-Change the web address/host name 
- 
-Configure remotely from another computer 
+## Optional extras 
+
+### Configure remotely from another computer 
   
+Once your Pi is up and running, you don't have to plug in the keyboard/mouse/TV to make further changes. On an Apple Mac, just open a Terminal window and enter the following command:
+
     ssh pi@raspberrypi.local
 
-The password is `raspberry` 
+When it asks for a password, enter `raspberry`.
+
+You can do something similar from a Windows machine with some [extra software](http://www.chiark.greenend.org.uk/~sgtatham/putty/).
+
+If you are connecting with a European Apple Mac, you may be wondering "Where the heck is the # key??". Hint: [hold down  Option and press 3](http://machash.com/mac-hash-key/). There it is. No, I don't know why it's not printed on the key. Ask Apple.
+
 
 
 
