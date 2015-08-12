@@ -39,10 +39,10 @@ Menu -> Preferences -> WiFi Configuration. Should show 'wlan0' in Adapter. Click
 Start Epiphany browser (globe icon), enter [www.google.com](http://www.google.com) and check you are online. 
 ![Now we're online](http://www.factbucket.com/IMG_1109.jpg)
 
-Now that you're online, it would be a good idea to go to this very page in the web browser. Enter [https://github.com/clanger9/PiPlayer/wiki/MediaPlayer-express-setup-guide](https://github.com/clanger9/PiPlayer/wiki/MediaPlayer-express-setup-guide). Now you can copy (Ctrl + c) and paste (Ctrl + v) the various commands instead of typing them. Much easier!
+Now that you're online, it would be a good idea to go to this very page in the web browser. Here's a short-cut to it: [https://goo.gl/h4vXtq](https://goo.gl/h4vXtq). Now you can copy (Ctrl + c) and paste (Ctrl + v) the various commands instead of typing them. Much easier!
 
 ### Update Debian 
-First, update the operating system to the latest version. Start LXTerminal (black screen icon). This opens up a command terminal. All of the rest of this guide will involve typing (or copying and pasting) commands into this terminal. You'll be a natural at it by the end of this guide, trust me.
+First, update the operating system to the latest version. Start LXTerminal (black screen icon). This opens up a command terminal. All of the rest of this guide will involve typing (or copying and pasting) commands into this terminal. You'll be a natural by the end of this guide, trust me.
 
 Type in (or copy & paste) the following command into the terminal, followed by Enter:
 
