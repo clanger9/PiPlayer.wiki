@@ -1,4 +1,4 @@
-This is a quick guide to making an OpenHome/AirPlay receiver using a Raspberry Pi. To follow this guide, you don't need to know how to use Linux. You do need to be able to use a mouse and type things in correctly. Don't worry, it'll be fine :-)
+This is a quick guide to making a WiFi OpenHome/AirPlay receiver using a Raspberry Pi. To follow this guide, you don't need to know how to use Linux. You do need to be able to use a mouse and type things in correctly. Don't worry, it'll be fine :-)
 
 ## Acknowledgements
 This page was put together using information from [PeteManchester](https://github.com/PeteManchester)'s excellent [MediaPlayer site](https://github.com/PeteManchester/MediaPlayer/wiki/Install-Raspberry-Pi) and [guussie](https://github.com/guussie)'s very helpful [MediaPlayer configuration guide](https://github.com/guussie/PiDS/wiki/01.-Digital-Streamer-based-on-a-Raspberry-Pi-and-the-openHome-mediaplayer). If you find this guide useful, please give them the credit.
@@ -19,7 +19,7 @@ You can find all the above on eBay, or just buy the whole lot in a [kit from Map
 If you want the cheapest possible solution, just plug a set of computer speakers into the headphone socket on the Raspberry Pi. For something that sounds a little better, you'll need a suitable USB DAC, amplifier and speakers. I went for [AudioEngine A2+](http://audioengineusa.com/Store/Powered-Speaker-Systems/A2-plus-W-Powered-Desktop-Speakers) integrated speakers. They sound brilliant in a small room or study. For something a bit more hi-fi, a [Class T amplifier](https://en.wikipedia.org/wiki/Class-T_amplifier) like a [Topping Vx1](http://www.tpdz.net/en/products/vx1/index.htm) is ideal, as it combines the DAC and amplifier functions into one unit. Most (but not all) USB DACs will work with Linux. It's probably a good idea to check [this list](https://volumio.org/forum/usb-dac-compatibility-list-t2151.html) or [this one](http://www.ap-linux.com/documentation/supported-dacs/) before buying anything expensive.
 
 ## Stuff you need to know 
-You'll need to know your WiFi network ID and your WiFi password.
+We're going to be connecting over WiFi, so you'll need to know your WiFi network ID and your WiFi password.
 
 ## Hardware setup 
 1. Unpack the Raspberry Pi kit
