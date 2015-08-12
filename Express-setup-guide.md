@@ -55,7 +55,7 @@ Enable USB sound as default
     sudo nano /etc/modprobe.d/alsa-base.conf
 
     # options snd-usb-audio index=-2
-    options snd-usb-audio nrpacks=1`
+    options snd-usb-audio nrpacks=1
 
     sudo su
     echo -n performance > /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor
