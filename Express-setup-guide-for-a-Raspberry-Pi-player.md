@@ -58,9 +58,9 @@ Enable USB sound as default
 `# options snd-usb-audio index=-2
 options snd-usb-audio nrpacks=1`
 
-`sudo su
-echo -n performance > /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor`
-exit`
+    `sudo su
+    echo -n performance > /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor
+    exit`
  
 # Set up the media player software
 ## Install mpd 
