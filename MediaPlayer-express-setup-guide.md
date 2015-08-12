@@ -44,13 +44,13 @@ First though, we need to set up WiFi.
 1. Click on Menu -> Preferences -> WiFi Configuration. It should show 'Adapter: wlan0' at the top. That means your WiFi dongle has been recognised and is working.
 2. Click the 'Scan' button and a list of available WiFi networks will appear.
 3. Double-click on your wireless network ID and put your WiFi password in the 'PSK' box. 
-4. Start the Epiphany Web Browser, enter [www.google.com](http://www.google.com) and check you are online. 
+4. Click the Epiphany Web Browser icon on the menu bar. When the browser window appears, enter [www.google.com](http://www.google.com) in the Address bar and check you are online. 
 ![Now we're online](http://www.factbucket.com/IMG_1109.jpg)
 
 Now that you're connected over WiFi, it would be a good idea to go to this very page in the web browser. Here's a short-cut to it: [https://goo.gl/h4vXtq](https://goo.gl/h4vXtq). Now you can copy (Ctrl + c) and paste (Ctrl + v) the various commands instead of typing them. Much easier!
 
 ### Update Debian 
-First, update the operating system to the latest version. Start LXTerminal (black screen icon). This opens up a command terminal. All of the rest of this guide will involve typing (or copying and pasting) commands into this terminal. You'll be a natural by the end of this guide, trust me.
+First, update the operating system to the latest version. Click the LXTerminal icon on the menu bar. This opens up a command terminal. All of the rest of this guide will involve typing (or copying and pasting) commands into this terminal. You'll be a natural by the end of this guide, trust me.
 
 Type in (or copy & paste) the following command into the terminal, followed by Enter:
 
