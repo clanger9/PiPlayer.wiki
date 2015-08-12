@@ -9,7 +9,7 @@ This page was put together using information from PeteManchester's excellent [Me
 * An 8GB SD card £8 
 * A 1A USB power supply £5-10 
 
-You'll also need the following to make the initial setup easier:
+You should also have the following on hand to make the initial setup easier:
 * An HDMI cable £2-5 
 * A wired or wireless USB Mouse & keyboard £10-15 
 
@@ -24,11 +24,14 @@ Your wireless network ID and password
 # Hardware setup 
 1. Unpack the Raspberry Pi kit
 2. If you bought a complete starter kit, just pop the pre-formatted SD card in. If not, install Raspian Debian Wheezy onto the card first by following [these instructions](https://www.raspberrypi.org/downloads). 
-3. Plug in the WiFi dongle, TV, power supply, keyboard & mouse. In the Maplin kit, the USB keyboard dongle is hidden in the keyboard under a small hatch.  
+3. Plug in the WiFi dongle, TV, power supply, keyboard & mouse. In the Maplin kit, the miniature USB keyboard dongle is hidden in the keyboard under a small hatch. The Maplin keyboard is rechargeable, so if you're not sure whether or not it is fully charged you should connect it to the spare outlet on the power supply. 
 ![Initial connections to Raspberry Pi](http://www.factbucket.com/IMG_1106.jpg)
 4. Switch the power on and you should see it boot up
 ![Initial boot](http://www.factbucket.com/IMG_1108.jpg)
-5. When the desktop appears, switch the keyboard on (blue light) & check it works. If not, press the 'connect' button on the back. If there is no light, connect it to the charger. 
+5. When the graphical desktop appears, switch the keyboard on (blue light) & check it works. If not, press the 'connect' button on the back. If there is no light, make sure it's connected to the power supply.
+6. If the desktop doesn't start automatically, start it now by typing the command
+
+    startx
  
 # Setting up the Debian operating system 
 ## Get connected 
