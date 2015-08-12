@@ -33,7 +33,11 @@ You'll need to know your WiFi network ID and your WiFi password.
 
     `startx`
  
-## Setting up the Debian operating system 
+## Setting up the Debian operating system
+### Find your way around the desktop
+There's menu bar at the top of the screen from which you can start commonly-used programs. We'll be using Epiphany browser and LXterminal.
+
+
 ### Get connected 
 Menu -> Preferences -> WiFi Configuration. Should show 'wlan0' in Adapter. Click 'Scan', double-click on your wireless network ID and put your wireless password in the 'PSK' box. 
 Start Epiphany browser (globe icon), enter [www.google.com](http://www.google.com) and check you are online. 
