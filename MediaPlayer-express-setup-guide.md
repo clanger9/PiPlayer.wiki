@@ -175,7 +175,7 @@ Now reboot your Pi with:
 
 That's it! 
 
-* You can now unplug the keyboard and monitor and plug in your speakers.
+* You can now unplug the keyboard and monitor and plug in your DAC and speakers.
 * You can stream to the device over Songcast (using Kinsky or Kazoo) or AirPlay (from Apple devices) 
 * You can access the web configuration screen via [http://raspberrypi.local](http://raspberrypi.local) 
  
