@@ -16,7 +16,7 @@ You should also have the following on hand to make the initial setup easier:
 You can find all the above on eBay, or just buy the whole lot in a [kit from Maplin](http://www.maplin.co.uk/p/model-b-raspberry-pi-advanced-kit-with-wireless-keyboard-n34qg).
 ![Maplin kit](http://www.factbucket.com/IMG_1107.jpg)
  
-If you want the cheapest possible solution, just plug a set of computer speakers into the headphone socket on the Raspberry Pi. For something that sounds a little better, you'll need a suitable DAC, amplifier and speakers. I went for [AudioEngine A2+](http://audioengineusa.com/Store/Powered-Speaker-Systems/A2-plus-W-Powered-Desktop-Speakers) integrated speakers. They sound brilliant in a small room or study. For something a bit more hi-fi, a [Class T amplifier](https://en.wikipedia.org/wiki/Class-T_amplifier) like a [Topping Vx1](http://www.tpdz.net/en/products/vx1/index.htm) is ideal, as it combines the DAC and amplifier functions into one unit. Most (but not all) USB DACs will work with Linux. It's probably a good idea to check [this list](https://volumio.org/forum/usb-dac-compatibility-list-t2151.html) or [this one](http://www.ap-linux.com/documentation/supported-dacs/) before buying anything expensive.
+If you want the cheapest possible solution, just plug a set of computer speakers into the headphone socket on the Raspberry Pi. For something that sounds a little better, you'll need a suitable USB DAC, amplifier and speakers. I went for [AudioEngine A2+](http://audioengineusa.com/Store/Powered-Speaker-Systems/A2-plus-W-Powered-Desktop-Speakers) integrated speakers. They sound brilliant in a small room or study. For something a bit more hi-fi, a [Class T amplifier](https://en.wikipedia.org/wiki/Class-T_amplifier) like a [Topping Vx1](http://www.tpdz.net/en/products/vx1/index.htm) is ideal, as it combines the DAC and amplifier functions into one unit. Most (but not all) USB DACs will work with Linux. It's probably a good idea to check [this list](https://volumio.org/forum/usb-dac-compatibility-list-t2151.html) or [this one](http://www.ap-linux.com/documentation/supported-dacs/) before buying anything expensive.
 
 ## Stuff you need to know 
 You'll need to know your WiFi network ID and your WiFi password.
@@ -189,7 +189,7 @@ Now reboot your Pi with:
 
 That's it! 
 
-* You can now unplug the keyboard and monitor and plug in your DAC and speakers.
+* You can now unplug the keyboard and monitor and plug in your USB DAC and speakers.
 * You can stream to the device over Songcast (using Kinsky or Kazoo) or AirPlay (from Apple devices) 
 * You can access the web configuration screen via [http://raspberrypi.local](http://raspberrypi.local) 
  
