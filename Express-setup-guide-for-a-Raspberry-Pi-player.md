@@ -58,9 +58,9 @@ Enable USB sound as default
 `# options snd-usb-audio index=-2
 options snd-usb-audio nrpacks=1`
 
-    `sudo su
+    sudo su
     echo -n performance > /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor
-    exit`
+    exit
  
 # Set up the media player software
 ## Install mpd 
@@ -72,8 +72,8 @@ options snd-usb-audio nrpacks=1`
 Add group "audio" 
 Comment out sample rate etc
 
-`audio_buffer_size "2048"`
-`buffer_before_play "10%"`
+    audio_buffer_size "2048"
+    buffer_before_play "10%"
 
 ## Install MediaPlayer 
 Now we need to get Pete's MediaPlayer software. Go to  
@@ -90,9 +90,9 @@ Change web port to 80
 Change mediaplayer_enable_avTransport from true to false. 
 Install with 
 
-`sudo install -m 755 -T mediaplayer.init /etc/init.d/mediaplayer
-sudo install -m 755 -T mediaplayer.sh /usr/local/bin/mediaplayer
-sudo insserv mediaplayer`
+    sudo install -m 755 -T mediaplayer.init /etc/init.d/mediaplayer
+    sudo install -m 755 -T mediaplayer.sh /usr/local/bin/mediaplayer
+    sudo insserv mediaplayer
 
 ## Add to Bonjour 
 Install avahi daemon: 
@@ -102,14 +102,14 @@ Install avahi daemon:
 `sudo nano /etc/avahi/services/http.service `
 with content: 
 
-`<service-group>
-`   <name replace-wildcards="yes">%h</name>
-   <service>
-      <type>_http._tcp</type>
-      <port>80</port>
-      <txt-record>path=/home/pi/mediaplayer/web</txt-record>
-   </service>
-</service-group>`   
+    <service-group>
+       <name replace-wildcards="yes">%h</name>
+       <service>
+          <type>_http._tcp</type>
+          <port>80</port>
+          <txt-record>path=/home/pi/mediaplayer/web</txt-record>
+       </service>
+    </service-group>   
  
 `sudo reboot`
  
