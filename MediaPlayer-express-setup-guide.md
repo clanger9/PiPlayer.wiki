@@ -157,8 +157,8 @@ The password is `raspberry`
  
 ## Issues
 
-1. There are two loud 'pops' from the speaker on boot-up as the sound system is initialised.
-2. Heavy CPU usage e.g. accessing the web page while playing music causes the audio to break up.
+1. There are two 'pops' from the speaker on boot-up as the sound system is initialised.
+2. CPU usage with AirPlay is high and occasionally causes the audio to break up.
 
 
 
