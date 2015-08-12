@@ -35,8 +35,7 @@ You'll need to know your WiFi network ID and your WiFi password.
  
 ## Setting up the Debian operating system
 ### Find your way around the desktop
-There's menu bar at the top of the screen from which you can start commonly-used programs. We'll be using Epiphany browser and LXterminal.
-
+There's menu bar at the top of the screen from which you can start commonly-used programs. We'll be using Epiphany Web Browser and LXTerminal.
 
 ### Get connected 
 Menu -> Preferences -> WiFi Configuration. Should show 'wlan0' in Adapter. Click 'Scan', double-click on your wireless network ID and put your wireless password in the 'PSK' box. 
@@ -55,13 +54,13 @@ Type in (or copy & paste) the following command into the terminal, followed by E
 Let it complete the upgrade. This will take a while - at least 30 minutes.
 
 ### Configure Debian 
-Enter the following command:
+First we need to tell the Pi about your country and locale. Enter the following command in the terminal:
 
     sudo raspi-config
 
-This will start the configuration program. Set the time zone to the correct one using the menu system. Exit the configuration program.
+This will start the configuration program. Choose `4 Internationalisation Options`. First choose `I1 Change Locale` and pick the right locale for your language and keyboard. Next choose `I2 Change Timezone` and pick the correct time zone. Now select `I3 Change Keyboard Layout`. Then select `<Finish>` to exit the configuration program.
 
-We do not need a swapfile, so enter the following commands to disable. Press Enter after each line: 
+We do not need a swapfile, so enter the following commands to disable it: 
 
     sudo swapoff -a
     sudo dd if=/dev/zero of=/var/swap bs=1M count=100
@@ -82,7 +81,7 @@ Now add the following line at the end of the file:
 
     options snd-usb-audio nrpacks=1
 
-These changes ensure that the USB DAC or speakers will be used (if present) and also tweak the USB interface for best performance.
+These changes ensure that the USB DAC or speakers will be used (if present) and also adjust the USB interface for best performance.
 
 Exit the editor by pressing "Ctrl + x" then "y".
 
@@ -123,13 +122,14 @@ Edit the file so it contains the following lines:
 Save the changes with Ctrl+x, y
 
 ### Install MediaPlayer 
-MediaPlayer provides the AirPlay and OpenHome services that are recognised by Linn and Apple audio sources. Go [here](https://github.com/PeteManchester/MediaPlayer) and click on the 'Download ZIP' button on the right. 
-When it's finished downloading, the Xarchiver window will pop up. On the left pane of that window, go to `MediaPlayer-master/com.upnp.mediaplayer/download/release`
- 
-On the right pane, double-click on `MediaPlayer.zip` 
+MediaPlayer provides the AirPlay and OpenHome services that are recognised by Linn and Apple audio sources.
 
-Right click on the `mediaplayer` folder that appears in the right pane and select Extract 
-Change the Extract to path to `/home/pi` and click Extract. You now have MediaPlayer installed in `/home/pi/mediaplayer`  
+Download MediaPlayer with:
+
+    wget -O mediaplayer.zip https://github.com/PeteManchester/MediaPlayer/blob/master/com.upnp.mediaplayer/download/beta/mediaplayer.zip?raw=true
+    unzip mediaplayer.zip
+
+You now have a copy of the MediaPlayer software in `/home/pi/mediaplayer`  
 
 Install MediaPlayer with: 
 
