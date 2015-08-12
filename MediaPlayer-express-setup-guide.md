@@ -134,8 +134,8 @@ Either way, you now have a copy of the MediaPlayer software in `/home/pi/mediapl
 
 Install MediaPlayer with: 
 
-    sudo install -m 755 -T mediaplayer.init /etc/init.d/mediaplayer
-    sudo install -m 755 -T mediaplayer.sh /usr/local/bin/mediaplayer
+    sudo install -m 755 -T mediaplayer/scripts/mediaplayer.init /etc/init.d/mediaplayer
+    sudo install -m 755 -T mediaplayer/scripts/mediaplayer.sh /usr/local/bin/mediaplayer
     sudo insserv mediaplayer
 
 Edit MediaPlayer's configuration file with:
