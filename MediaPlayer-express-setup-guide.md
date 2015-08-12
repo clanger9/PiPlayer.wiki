@@ -1,7 +1,7 @@
 This is a quick guide to making an OpenHome/AirPlay receiver using a Raspberry Pi. To follow this guide, you don't need to know how to use Linux. You do need to be able to use a mouse and type things in correctly. Don't worry, it'll be fine :-)
 
 ## Acknowledgements
-This page was put together using information from PeteManchester's excellent [MediaPlayer site](https://github.com/PeteManchester/MediaPlayer/wiki/Install-Raspberry-Pi) and guussie's very helpful [MediaPlayer configuration guide](https://github.com/guussie/PiDS/wiki/01.-Digital-Streamer-based-on-a-Raspberry-Pi-and-the-openHome-mediaplayer). If you find this guide useful, please give them the credit.
+This page was put together using information from [PeteManchester](https://github.com/PeteManchester)'s excellent [MediaPlayer site](https://github.com/PeteManchester/MediaPlayer/wiki/Install-Raspberry-Pi) and [guussie](https://github.com/guussie)'s very helpful [MediaPlayer configuration guide](https://github.com/guussie/PiDS/wiki/01.-Digital-Streamer-based-on-a-Raspberry-Pi-and-the-openHome-mediaplayer). If you find this guide useful, please give them the credit.
 
 ## Stuff you need 
 * A Raspberry Pi (probably Model B or newer) for £25-30 
@@ -130,12 +130,12 @@ Save the changes with Ctrl+x, y
 ### Install MediaPlayer 
 MediaPlayer provides the AirPlay and OpenHome services that are recognised by Linn and Apple audio sources.
 
-Download MediaPlayer with:
+Download the beta version of MediaPlayer with:
 
     wget -O mediaplayer.zip https://goo.gl/SQRjrk 
     unzip mediaplayer.zip
 
-Note that I have used a shortened URL to make it easier to type. The full URL for the software is [https://github.com/PeteManchester/MediaPlayer/blob/master/com.upnp.mediaplayer/download/beta/mediaplayer.zip?raw=true](https://github.com/PeteManchester/MediaPlayer/blob/master/com.upnp.mediaplayer/download/beta/mediaplayer.zip?raw=true) - you could always download it with a web browser, if you prefer. 
+Note that I have used a shortened URL to make it easier to type. The full URL for the beta version of the software is [https://github.com/PeteManchester/MediaPlayer/blob/master/com.upnp.mediaplayer/download/beta/mediaplayer.zip?raw=true](https://github.com/PeteManchester/MediaPlayer/blob/master/com.upnp.mediaplayer/download/beta/mediaplayer.zip?raw=true). Pete has fixed some issues in the scripts at the time of writing, so I recommend you get the beta version. You could always download it with a web browser, if you prefer. 
 Either way, you now have a copy of the MediaPlayer software in `/home/pi/mediaplayer`  
 
 Install MediaPlayer with: 
