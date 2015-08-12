@@ -26,12 +26,12 @@ You'll need to know your WiFi network ID and your WiFi password.
 ## Hardware setup 
 1. Unpack the Raspberry Pi kit
 2. If you bought a complete starter kit, just pop the pre-formatted SD card in. If not, install Raspian Debian Wheezy onto the card first by following [these instructions](https://www.raspberrypi.org/downloads). 
-3. Plug in the WiFi dongle, TV, power supply, keyboard & mouse. There's no need to plug in your DAC and speakers just yet. In the Maplin kit, the miniature USB keyboard dongle is hidden in the keyboard under a small hatch. The Maplin keyboard is rechargeable, so if you're not sure whether or not it is fully charged you should connect it to the spare outlet on the power supply. 
+3. Plug in the USB WiFi dongle, HDMI cable to the TV, micro USB cable to the power supply and USB keyboard & mouse. There's no need to plug in your DAC and speakers just yet. In the Maplin kit, the wireless USB keyboard dongle is hidden in the keyboard under a small hatch. The Maplin keyboard is rechargeable, so if you're not sure whether or not it is fully charged, you should connect it to the spare outlet on the power supply now. 
 ![Initial connections to Raspberry Pi](http://www.factbucket.com/IMG_1106.jpg)
-4. Switch the power on and you should see it boot up
+4. Switch the power on and you should see it boot up.
 ![Initial boot](http://www.factbucket.com/IMG_1108.jpg)
 5. When the graphical desktop appears, switch the keyboard on (blue light) & check it works. If not, press the 'connect' button on the back. If there is no light, make sure it's connected to the power supply.
-6. If the desktop doesn't start automatically, start it now by typing the command
+6. If the desktop doesn't start automatically, start it now by typing the the command at the command prompt:
 
     `startx`
  
@@ -55,7 +55,7 @@ Enter the following command:
 
 Set the time zone to the correct one using the menu system.
 
-We do not need a swapfile so disable it with with: 
+We do not need a swapfile, so disable it with with: 
 
     sudo swapoff -a
     sudo dd if=/dev/zero of=/var/swap bs=1M count=100
