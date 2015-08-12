@@ -35,19 +35,23 @@ Start Epiphany browser (globe icon), enter www.google.com and check you are onli
 
 ## Update Linux 
 Next update the operating system to the latest version. Start LXTerminal (black screen icon), type in
+
 `sudo apt-get update && sudo apt-get upgrade`
 
 Let it complete the upgrade (this will take a while - at least 30 minutes).
 
 ## Configure Linux 
 Enter the following command
+
 `sudo raspi-config`
 
 From the menu system
+
 `sudo swapoff -a`
 `sudo dd if=/dev/zero of=/var/swap bs=1M count=100`
 
 Enable USB sound as default 
+
 `sudo nano /etc/modprobe.d/alsa-base.conf`
 `# options snd-usb-audio index=-2`
 `options snd-usb-audio nrpacks=1`
@@ -57,11 +61,13 @@ Enable USB sound as default
  
 # Set up the media player software
 ## Install mpd 
+
 `sudo apt-get install mpd`
 `sudo nano /etc/mpd.conf`
 
 Add group "audio" 
 Comment out sample rate etc
+
 `audio_buffer_size "2048"`
 `buffer_before_play "10%"`
 
@@ -72,21 +78,26 @@ When it's finished downloading, the Xarchiver window will pop up. On the left pa
 On the right pane, double-click on MediaPlayer.zip 
 Right click on the mediaplayer folder that appears in the right pane and select Extract 
 Change the Extract to path to /home/pi and click Extract. You now have MediaPlayer installed in /home/pi/mediaplayer  
+
 `nano mediaplayer/app.properties` 
+
 Change mediaplayer_friendly_name from "Default" to something more descriptive e.g. "MediaPlayer" 
 Change web port to 80 
 Change mediaplayer_enable_avTransport from true to false. 
 Install with 
+
 `sudo install -m 755 -T mediaplayer.init /etc/init.d/mediaplayer`
 `sudo install -m 755 -T mediaplayer.sh /usr/local/bin/mediaplayer`
 `sudo insserv mediaplayer`
 
 ## Add to Bonjour 
 Install avahi daemon: 
+
 `sudo apt-get install libnss-mdns`
  
 `sudo nano /etc/avahi/services/http.service `
 with content: 
+
 `<service-group>`
 `   <name replace-wildcards="yes">%h</name>`
 `   <service>`
