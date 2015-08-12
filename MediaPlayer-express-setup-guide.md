@@ -47,7 +47,7 @@ First though, we need to set up WiFi.
 4. Click the Epiphany Web Browser icon on the menu bar. When the browser window appears, enter [www.google.com](http://www.google.com) in the Address bar and check you are online. 
 ![Now we're online](http://www.factbucket.com/IMG_1109.jpg)
 
-Now that you're connected over WiFi, it would be a good idea to go to this very page in the web browser. Here's a short-cut to it: [https://goo.gl/h4vXtq](https://goo.gl/h4vXtq). Now you can copy (Ctrl + c) and paste (Ctrl + v) the various commands instead of typing them. Much easier!
+Now that you're connected over WiFi, it would be a good idea to go to this very page in the web browser. Enter [goo.gl/h4vXtq](https://goo.gl/h4vXtq) into the Address bar and this page should appear. Now you can copy (Ctrl + c) and paste (Ctrl + v) the various commands instead of typing them. Much easier!
 
 ### Update Debian 
 First, update the operating system to the latest version. Click the LXTerminal icon on the menu bar. This opens up a command terminal. All of the rest of this guide will involve typing (or copying and pasting) commands into this terminal. You'll be a natural by the end of this guide, trust me.
