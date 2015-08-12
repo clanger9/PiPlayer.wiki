@@ -39,8 +39,10 @@ There's menu bar at the top of the screen from which you can start commonly-used
 First though, we need to set up WiFi. 
 
 ### Get connected 
-Menu -> Preferences -> WiFi Configuration. Should show 'wlan0' in Adapter. Click 'Scan', double-click on your wireless network ID and put your wireless password in the 'PSK' box. 
-Start Epiphany browser (globe icon), enter [www.google.com](http://www.google.com) and check you are online. 
+1. Click on Menu -> Preferences -> WiFi Configuration. It should show 'Adapter: wlan0'.
+2. Click the 'Scan' button and a list of available WiFi networks will appear.
+3. Double-click on your wireless network ID and put your wireless password in the 'PSK' box. 
+4. Start Epiphany browser (globe icon), enter [www.google.com](http://www.google.com) and check you are online. 
 ![Now we're online](http://www.factbucket.com/IMG_1109.jpg)
 
 Now that you're online, it would be a good idea to go to this very page in the web browser. Here's a short-cut to it: [https://goo.gl/h4vXtq](https://goo.gl/h4vXtq). Now you can copy (Ctrl + c) and paste (Ctrl + v) the various commands instead of typing them. Much easier!
