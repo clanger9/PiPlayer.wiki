@@ -6,14 +6,14 @@ Just follow everything here carefully and it should work...
 This page was put together using information from PeteManchester's excellent [MediaPlayer site](https://github.com/PeteManchester/MediaPlayer/wiki/Install-Raspberry-Pi) and guussie's very helpful [MediaPlayer configuration guide](https://github.com/guussie/PiDS/wiki/01.-Digital-Streamer-based-on-a-Raspberry-Pi-and-the-openHome-mediaplayer). If you find this guide useful, please give them the credit.
 
 ## Stuff you need 
-* A Raspberry Pi (probably Model B or better) £25-30 
-* A USB WiFi dongle £5 
-* An 8GB SD card £8 
-* A 1A USB power supply £5-10 
+* A Raspberry Pi (probably Model B or newer) for £25-30 
+* A USB WiFi dongle for around £5 
+* An 8GB SD card for around £8 
+* A 1A USB power supply for £5-10 
 
 You should also have the following on hand to make the initial setup easier:
-* An HDMI cable £2-5 
-* A wired or wireless USB Mouse & keyboard £10-15 
+* An HDMI cable (£2-5) 
+* A wired or wireless USB Mouse & keyboard (£10-15)
 
 You can find all the above on eBay, or just buy the whole lot in a [kit from Maplin](http://www.maplin.co.uk/p/model-b-raspberry-pi-advanced-kit-with-wireless-keyboard-n34qg).
 ![Maplin kit](http://www.factbucket.com/IMG_1107.jpg)
