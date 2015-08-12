@@ -108,7 +108,7 @@ Edit mpd's configuration file with:
 
     sudo nano /etc/mpd.conf
 
-Edit the file so it contains the following lines:
+This is a long file and you'll need to scroll around to find all the following configuration options. Edit the file so it contains all of the the following:
 
     group "audio"              # uncommented to give mpd permission to access USB sound devices
 
@@ -120,6 +120,7 @@ Edit the file so it contains the following lines:
       # mixer_device "default" # commented out so that mpd can find the volume control
       # mixer_control "PCM"    # commented out so that mpd can find the volume control
       # mixer_index "0"        # commented out so that mpd can find the volume control
+    }
 
     audio_buffer_size "2048"
     buffer_before_play "10%"
