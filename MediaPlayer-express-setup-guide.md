@@ -142,11 +142,12 @@ Edit MediaPlayer's configuration file with:
 
     nano ~/mediaplayer/app.properties
 
-Edit the file so it contains the following lines:
+Look for the following configuration settings in the file and change them to:
 
-    mediaplayer_friendly_name="MediaPlayer" 
-    web_server_port=80
+    mediaplayer_friendly_name=MediaPlayer
+    mediaplayer_startup_volume=50 
     mediaplayer_enable_avTransport=false 
+    web_server_port=80
 
 Save the changes with Ctrl+x, y
 
