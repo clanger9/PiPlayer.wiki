@@ -97,8 +97,8 @@ Finally, ensure the Pi always runs in 'performance' mode to reduce the chance of
     exit
  
 ## Set up the media player software
-### Install mpd 
-mpd provides the service to play back audio streams on your Pi.
+### Install [mpd](http://www.musicpd.org) 
+Music Player Daemon (mpd) provides the service to play back audio streams on your Pi.
 
 Install mpd with:
 
@@ -129,7 +129,7 @@ This is a long file and you'll need to scroll around to find all the following c
 
 Save the changes with Ctrl+x, y
 
-### Install MediaPlayer 
+### Install [MediaPlayer](https://github.com/PeteManchester/MediaPlayer) 
 MediaPlayer provides the AirPlay and OpenHome services that are recognised by Linn and Apple audio sources.
 
 Download the beta version of MediaPlayer with:
