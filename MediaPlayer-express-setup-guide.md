@@ -1,9 +1,9 @@
 This is a quick guide to making an OpenHome/AirPlay receiver using a Raspberry Pi. To follow this guide, you don't need to know how to use Linux. Just follow everything here carefully and it should work.
 
-# Acknowledgements
+## Acknowledgements
 This page was put together using information from PeteManchester's excellent [MediaPlayer site](https://github.com/PeteManchester/MediaPlayer/wiki/Install-Raspberry-Pi) and guussie's very helpful [MediaPlayer configuration guide](https://github.com/guussie/PiDS/wiki/01.-Digital-Streamer-based-on-a-Raspberry-Pi-and-the-openHome-mediaplayer). If you find this guide useful, please give them the credit.
 
-# Stuff you need 
+## Stuff you need 
 * A Raspberry Pi (probably Model B or better) £25-30 
 * A USB WiFi dongle £5 
 * An 8GB SD card £8 
@@ -18,10 +18,10 @@ You can find all the above on eBay, or just buy the whole lot in a [kit from Map
  
 If you want the cheapest possible solution, just plug a set of computer speakers into the headphone socket on the Raspberry Pi. For something that sounds a little better, you'll need a suitable DAC, amplifier and speakers. I went for [these](http://audioengineusa.com/Store/Powered-Speaker-Systems/A2-plus-W-Powered-Desktop-Speakers) integrated speakers. They sound brilliant in a small room or study. For hi-fi use, a [Class T amplifier](https://en.wikipedia.org/wiki/Class-T_amplifier) like [this](http://www.tpdz.net/en/products/vx1/index.htm) is ideal, as it combines the DAC and amplifier functions into one unit.
 
-# Stuff you need to know 
+## Stuff you need to know 
 Your wireless network ID and password 
 
-# Hardware setup 
+## Hardware setup 
 1. Unpack the Raspberry Pi kit
 2. If you bought a complete starter kit, just pop the pre-formatted SD card in. If not, install Raspian Debian Wheezy onto the card first by following [these instructions](https://www.raspberrypi.org/downloads). 
 3. Plug in the WiFi dongle, TV, power supply, keyboard & mouse. In the Maplin kit, the miniature USB keyboard dongle is hidden in the keyboard under a small hatch. The Maplin keyboard is rechargeable, so if you're not sure whether or not it is fully charged you should connect it to the spare outlet on the power supply. 
@@ -33,20 +33,20 @@ Your wireless network ID and password
 
     `startx`
  
-# Setting up the Debian operating system 
-## Get connected 
+## Setting up the Debian operating system 
+### Get connected 
 Menu -> Preferences -> WiFi Configuration. Should show 'wlan0' in Adapter. If not there, wireless isn't working. I had to put another dongle in from my set top box, which worked fine. Click 'Scan', double-click on your wireless network ID and put your wireless password in the 'PSK' box. 
 Start Epiphany browser (globe icon), enter www.google.com and check you are online. 
 ![Now we're online](http://www.factbucket.com/IMG_1109.jpg)
 
-## Update Debian 
+### Update Debian 
 Next update the operating system to the latest version. Start LXTerminal (black screen icon), type in
 
     sudo apt-get update && sudo apt-get upgrade
 
 Let it complete the upgrade. This will take a while - at least 30 minutes.
 
-## Configure Debian 
+### Configure Debian 
 Enter the following command:
 
     sudo raspi-config
@@ -75,8 +75,9 @@ Finally, ensure the Pi always runs in 'performance' mode to reduce the chance of
     echo -n performance > /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor
     exit
  
-# Set up the media player software
-## Install mpd 
+## Set up the media player software
+### Install mpd 
+mpd provides the service to play back the audio streams that are received by your Pi. Install it with
 
     sudo apt-get install mpd
 
@@ -88,8 +89,8 @@ Comment out sample rate etc
     audio_buffer_size "2048"
     buffer_before_play "10%"
 
-## Install MediaPlayer 
-Now we need to get Pete's MediaPlayer software. Go [here](https://github.com/PeteManchester/MediaPlayer) and click on the 'Download ZIP' button on the right. 
+### Install MediaPlayer 
+MediaPlayer provides the AirPlay and OpenHome services that are recognised by Linn and Apple audio sources. Go [here](https://github.com/PeteManchester/MediaPlayer) and click on the 'Download ZIP' button on the right. 
 When it's finished downloading, the Xarchiver window will pop up. On the left pane of that window, go to `MediaPlayer-master/com.upnp.mediaplayer/download/release`
  
 On the right pane, double-click on `MediaPlayer.zip` 
@@ -110,8 +111,8 @@ Install with:
     sudo install -m 755 -T mediaplayer.sh /usr/local/bin/mediaplayer
     sudo insserv mediaplayer
 
-## Add to Bonjour 
-The following steps allow you to easily access MediaPlayer's web page from your browser.
+### Add to Bonjour 
+Bonjour enables other computers on your network to find your Pi. The following steps allow you to easily access MediaPlayer's web page from your browser.
 
 Install the avahi daemon with: 
 
