@@ -140,9 +140,9 @@ Now reboot your Pi with:
 
 That's it! 
 
-You can now unplug the keyboard and monitor and plug in your speakers.
-You can stream to the device over Songcast (using Kinsky or Kazoo) or AirPlay (from iThings) 
-You can access the web configuration screen via [http://raspberrypi.local](http://raspberrypi.local) 
+* You can now unplug the keyboard and monitor and plug in your speakers.
+* You can stream to the device over Songcast (using Kinsky or Kazoo) or AirPlay (from iThings) 
+* You can access the web configuration screen via [http://raspberrypi.local](http://raspberrypi.local) 
  
 ## Options 
  
@@ -152,9 +152,12 @@ Configure remotely from another computer
   
     ssh pi@raspberrypi.local
 
-Password: raspberry 
+The password is `raspberry` 
  
- 
+ ## Issues
+
+1. There are two loud 'pops' from the speaker on boot-up as the sound system is initialised.
+2. Heavy CPU usage e.g. accessing the web page while playing music causes the audio to break up.
 
 
 
