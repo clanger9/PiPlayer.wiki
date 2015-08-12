@@ -44,7 +44,7 @@ Now that you're online, it would be a good idea to go to this very page in the w
 ### Update Debian 
 First, update the operating system to the latest version. Start LXTerminal (black screen icon). This opens up a command terminal. All of the rest of this guide will involve typing (or copying and pasting) commands into this terminal. You'll be a natural at it by the end of this guide, trust me.
 
-Type in the following command, followed by Enter:
+Type in (or copy & paste) the following command into the terminal, followed by Enter:
 
     sudo apt-get update && sudo apt-get upgrade
 
