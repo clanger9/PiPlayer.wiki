@@ -167,7 +167,7 @@ Edit Bonjour's configuration file with:
 
     sudo nano /etc/avahi/services/http.service
 
-Edit the file so it contains the following lines:
+The file is likely to be empty. Add the following lines:
 
     <service-group>
        <name replace-wildcards="yes">%h</name>
