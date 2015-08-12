@@ -65,7 +65,7 @@ First we need to tell the Pi about your country and locale. Enter the following 
 
 This will start the configuration program. Choose `4 Internationalisation Options`. First choose `I1 Change Locale` and pick the right locale for your language and keyboard. Next choose `I2 Change Timezone` and pick the correct time zone. Now select `I3 Change Keyboard Layout`. Then select `<Finish>` to exit the configuration program.
 
-We do not need a swapfile, so enter the following commands to disable it: 
+We do not need a swapfile, so enter the following commands in terminal to disable it: 
 
     sudo swapoff -a
     sudo dd if=/dev/zero of=/var/swap bs=1M count=100
