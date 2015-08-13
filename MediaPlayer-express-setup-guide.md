@@ -1,7 +1,7 @@
 This is a quick guide to making a WiFi OpenHome/AirPlay receiver using a Raspberry Pi. To follow this guide, you don't need to know how to use Linux. You do need to be able to use a mouse and type things in correctly. Don't worry, it'll be fine :-)
 
 ## Acknowledgements
-This page was put together using information from [PeteManchester](https://github.com/PeteManchester)'s excellent [MediaPlayer site](https://github.com/PeteManchester/MediaPlayer/wiki/Install-Raspberry-Pi) and [guussie](https://github.com/guussie)'s very helpful [MediaPlayer configuration guide](https://github.com/guussie/PiDS/wiki/01.-Digital-Streamer-based-on-a-Raspberry-Pi-and-the-openHome-mediaplayer). If you find this guide useful, please give them the credit.
+This page was put together using information from [PeteManchester](https://github.com/PeteManchester)'s excellent [MediaPlayer site](https://github.com/PeteManchester/MediaPlayer/wiki/Install-Raspberry-Pi) and [guussie](https://github.com/guussie)'s very helpful [MediaPlayer configuration guide](https://github.com/guussie/PiDS/wiki/01.-Digital-Streamer-based-on-a-Raspberry-Pi-and-the-openHome-mediaplayer). If you find this guide useful, please give them the credit. Finally, thanks to [Linn](http://linn.co.uk) for making their [OpenHome protocol](http://www.openhome.org) open source while also making some [awesome](http://www.linn.co.uk/systems/technology/exakt) hifi gear.
 
 ## Stuff you need 
 * A Raspberry Pi (probably Model B or newer) for £25-30 
