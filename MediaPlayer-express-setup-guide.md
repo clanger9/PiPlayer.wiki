@@ -149,6 +149,7 @@ Install the MediaPlayer startup scripts with:
     sudo insserv mediaplayer
 
 Make sure you get the _whole_ of the above lines - GitHub's Wiki seems to put them in a box that truncates the display text...
+
 Edit MediaPlayer's configuration file with:
 
     nano ~/mediaplayer/app.properties
