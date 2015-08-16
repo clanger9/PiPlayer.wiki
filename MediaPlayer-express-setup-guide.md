@@ -127,6 +127,8 @@ This is a long file and you'll need to scroll around to find all the following c
     audio_buffer_size "2048"
     buffer_before_play "10%"
 
+The above should work fine for more or less any USB DAC. If you have a DAC like a [HifiBerry](https://www.hifiberry.com) that connects directly to the IO pins on the Pi, you might need to specify `mixer_control` to get the volume control to work. Check the documentation that came with your DAC for the right settings.
+
 Save the changes with Ctrl+x, y
 
 ### Install [MediaPlayer](https://github.com/PeteManchester/MediaPlayer) 
