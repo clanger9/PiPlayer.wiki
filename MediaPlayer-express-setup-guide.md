@@ -1,4 +1,6 @@
-This is a quick guide to making a WiFi OpenHome/AirPlay receiver using a Raspberry Pi. This is an easy, low-cost way to extend a Linn multi-room in situations when a proper Linn streamer might be overkill. You get similar features to  Linn DS streamer, i.e synchronised multi-room playback, streaming from your music library, radio and AirPlay, all controllable from Kinsky or Kazoo.
+This is a quick guide to making a WiFi OpenHome/AirPlay receiver using a Raspberry Pi. 
+
+The solution described here isn't a replacement for a top-quality Linn DS system. The Raspberry Pi will probably struggle with ultra-high bitrate audio (especially over USB) and it's never going to be audiophile grade. Whit it gives you is a cheap, wi-fi connected streamer that integrates nicely with a Linn system. You get similar features to Linn DS streamers, i.e synchronised multi-room playback, streaming from your music library, internet radio and AirPlay, all controllable from Kinsky or Kazoo. It is ideal for situations where a Linn DS might be overkill.
 
 To follow this guide, you don't need to know how to use Linux. You do need to be able to use a mouse and type things in correctly. Don't worry, it'll be fine :-)
 
