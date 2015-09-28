@@ -131,7 +131,7 @@ This is a long file and you'll need to scroll around to find all the following c
     audio_buffer_size "2048"
     buffer_before_play "10%"
 
-The above should work fine for more or less any USB DAC. The lines beginning with a # are 'commented out', meaning that mpd is free to chose its own defaults. Mostly, it gets things right, but sometimes it doesn't. For example, if you have a DAC like a [HifiBerry](https://www.hifiberry.com) that connects directly to the IO pins on the Pi, you might need to specify `mixer_control "Digital"` (without the #) to get the volume control to work. Check the documentation that came with your DAC for the right settings.
+The above should work fine for more or less any USB DAC. The lines beginning with a # are 'commented out', meaning that mpd is free to chose its own defaults. Mostly, it gets things right, but sometimes it doesn't. For example, if you have a DAC like a [HifiBerry](https://www.hifiberry.com) that connects directly to the IO pins on the Pi, you might need to specify `mixer_control "Digital"` (without the #) to get the volume control to work. Similarly, a HifiBerry Amp+ seems to need `mixer_control "Master"`. Check the documentation that came with your DAC for the right settings.
 
 Save the changes with Ctrl+x, y
 
