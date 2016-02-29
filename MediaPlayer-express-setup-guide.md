@@ -94,11 +94,15 @@ These changes ensure that the USB DAC or speakers will be used (if present) and 
 
 Exit the editor by pressing "Ctrl + x" then "y".
 
-Finally, ensure the Pi always runs in 'performance' mode to reduce the chance of audio skipping. Enter the following commands in the terminal:
+Finally, ensure the Pi always runs in 'performance' mode to reduce the chance of audio skipping. To do this, we need to add a line to the main startup script.
 
-    sudo su
-    echo -n performance > /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor
-    exit
+    sudo nano /etc/rc.local
+
+Add the following line to the file just before the line that says 'exit 0':
+
+    echo -n "performance" > /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor
+
+Exit the editor by pressing "Ctrl + x" then "y". On the each reboot, this new setting will be applied to keep the Pi in performance mode.
  
 ## Set up the media player software
 ### Install [mpd](http://www.musicpd.org) 
