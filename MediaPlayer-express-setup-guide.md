@@ -100,7 +100,7 @@ Finally, ensure the Pi always runs in 'performance' mode to reduce the chance of
 
 Add the following line to the file just before the line that says 'exit 0':
 
-    echo -n "performance" > /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor
+    echo -n "performance" > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
 
 Exit the editor by pressing "Ctrl + x" then "y". On the each reboot, this new setting will be applied to keep the Pi in performance mode.
  
